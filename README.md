@@ -41,7 +41,7 @@ Configured and verified a Windows 11 virtual machine for **local account provisi
 
 ## 📸 Screenshot Evidence
 
-> 💾 **[Download Screenshots PDF](docs/windows-11-endpoint-administration-project-screenshots.pdf)**
+> 💾 **[Download Screenshots PDF](Docs/windows-11-endpoint-administration-project-screenshots.pdf)**
 
 The PDF shows the virtual machine setup, provisioning package configuration, UAC policy settings, Start layout export, static IP configuration, storage pool and mirrored space creation, NTFS and share permissions, and File History settings.
 
